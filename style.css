@@ -1,0 +1,73 @@
+*{box-sizing:border-box}
+:root{--ink:#112d43;--line:#cbd3d2;--paper:#faf9f4;--orange:#f0562d}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{width:min(93%,1000px);margin:auto}
+header,footer{display:flex;align-items:center;gap:.7rem;border-bottom:1px solid var(--line);padding:21px 0;font-weight:720}
+.mark{font:38px/1 Georgia,serif;color:var(--orange)}
+.tag{margin-left:auto;font:600 11px monospace;letter-spacing:1.6px}
+h1,h2,p,figure{margin:0}
+h1{font:normal clamp(39px,5vw,62px)/1.06 Georgia,serif;letter-spacing:-.045em;margin:34px 0 13px}
+h2{font-size:22px;line-height:1.2;letter-spacing:-.03em}
+.intro{font-size:18px;max-width:690px;color:#3c5362}
+.work{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;margin:29px 0 42px;border-radius:18px;border:1px solid var(--line);overflow:hidden;background:white}
+.controls{padding:30px 32px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px 19px;margin:22px 0}
+label{font:600 14px/1.5 system-ui;min-width:0}
+label span{float:right;font:13px/1.65 monospace;color:#4c6169}
+input{display:block;width:100%;border:1px solid #adbcc2;border-radius:7px;padding:10px 12px;color:var(--ink);background:#fcfcfb;font:550 23px/1.2 system-ui;margin-top:5px}
+input:invalid{border:2px solid #a02b0b}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #217d96;outline-offset:2px}
+button{border:1px solid #b7c6cd;font:600 13px system-ui;color:var(--ink);background:white;border-radius:20px;padding:8px 12px;cursor:pointer}
+button:hover{background:#e9f0f2}
+button:last-of-type{color:white;background:var(--ink)}
+.presets{display:flex;gap:7px;flex-wrap:wrap}
+.hint,#warning{margin-top:14px;font-size:14px;color:#4c6169}
+#warning{color:#a02b0b}
+#warning:empty{display:none}
+figure{background-color:#eff1e9;background-image:radial-gradient(#d2d9d3 1px,transparent 1px);background-size:13px 13px;padding:20px 15px;align-self:stretch;align-content:center}
+svg{display:block;width:min(100%,355px);margin:auto}
+figcaption{display:flex;align-items:center;justify-content:center;gap:8px;font:13px system-ui}
+i{width:10px;height:10px;background:var(--orange)}
+i+i,i:nth-of-type(2){margin-left:8px;background:none;border:1px dashed}
+#results{grid-column:1/-1}
+.metrics{background:var(--ink);color:#d3e2ed;display:grid;grid-template-columns:repeat(3,1fr);padding:25px 7px;font-size:14px}
+.metrics>div{padding:0 26px}
+.metrics>div+div{border-left:1px solid #526579}
+strong{display:block;font:600 clamp(25px,4vw,43px)/1.25 system-ui;letter-spacing:-.045em;color:white;overflow-wrap:anywhere}
+.metrics div:last-child strong{color:#ffc383}
+small{font-size:13px}
+#comparison{padding:20px 32px 0;font-weight:620}
+#equation{padding:6px 32px 20px;font-size:14px;color:#4a626b}
+#results h2{border-top:1px solid var(--line);padding:24px 32px 10px}
+table{border-collapse:collapse;width:calc(100% - 64px);margin:5px 32px 28px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #d9e2e3}
+thead{font-size:14px;color:#496168}
+.match{background:#ffecd8;font-weight:680}
+article,footer{margin:0 auto;max-width:730px}
+article{font-size:17px;line-height:1.7}
+article h2{font:normal 32px/1.2 Georgia,serif;letter-spacing:-.025em;margin:32px 0 16px}
+article p{margin:15px 0}
+a{color:#075b79;text-underline-offset:.18em}
+pre{padding:22px;border-radius:12px;background:#102d43;color:#e9f4f8;font:14px/1.65 monospace;white-space:pre-wrap}
+code{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);border-bottom:0;color:#4b6069;font-size:13px;font-weight:450;margin-top:36px;padding-bottom:40px}
+@media(max-width:750px){
+  main{width:92%}
+  .work{grid-template-columns:1fr}
+  .controls{padding:22px 17px}
+  .metrics{font-size:12px;padding:20px 4px}
+  .metrics>div{padding:0 8px;min-width:0}
+  small{font-size:11px}
+  svg{max-width:264px}
+  .presets{gap:5px}
+  button{font-size:12px;padding:8px 9px}
+  form{gap:15px 11px}
+  label{font-size:13px}
+  label span{font-size:11px}
+  #comparison,#equation,#results h2{padding-left:16px;padding-right:16px}
+  table{width:calc(100% - 24px);margin:0 12px 20px;font-size:13px}
+  th,td{padding:8px 4px}
+  thead{font-size:12px}
+  .intro,article{font-size:16px}
+  article h2{font-size:27px}
+}
